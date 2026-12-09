@@ -83,7 +83,7 @@ NetMonitor/
 Klik tombol hijau **Code > Download ZIP**, lalu ekstrak. Atau pakai Git:
 
 ```powershell
-git clone https://github.com/wildenskambu17-ux/NetMonitor.git
+https://github.com/wildenskambu17-ux/tugas-git
 ```
 
 **2. Buka PowerShell di folder `NetMonitor`**
