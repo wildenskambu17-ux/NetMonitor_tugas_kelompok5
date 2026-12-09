@@ -161,6 +161,6 @@ Server yang sama dibaca lewat tiga protokol. Nilainya sama, tetapi bentuk permin
 ## Identitas
 
 Mata kuliah: Pemrograman Berorientasi Objek
-Kelas: 3B Teknik Informatika
-Dosen pengampu: [Nama Dosen]
+Kelas: 3B 
+Dosen pengampu: Ermin.S.Kom., M.Kom.
 Universitas Muhammadiyah Sorong, 2026
