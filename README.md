@@ -83,7 +83,7 @@ NetMonitor/
 Klik tombol hijau **Code > Download ZIP**, lalu ekstrak. Atau pakai Git:
 
 ```powershell
-https://github.com/wildenskambu17-ux/tugas-git
+https://github.com/wildenskambu17-ux/NetMonitor_tugas_kelompok5
 ```
 
 **2. Buka PowerShell di folder `NetMonitor`**
@@ -91,7 +91,7 @@ https://github.com/wildenskambu17-ux/tugas-git
 Buka folder `NetMonitor` (yang berisi `src` dan `README.md`) di File Explorer, klik bilah alamat, ketik `powershell`, lalu tekan Enter. Atau pindah folder secara manual, misalnya:
 
 ```powershell
-cd C:\Users\User\Documents\NetMonitor
+cd C:\Users\User\Documents\NetMonitor_tugas_kelompok5
 ```
 
 **3. Kompilasi**
